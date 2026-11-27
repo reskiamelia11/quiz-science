@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Science PlayLab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#142B45;--teal:#42D9C5;--yellow:#FFD166;--sky:#EAF6FF;--lav:#E9E1FF;--white:#fff;--muted:#60758b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Nunito,sans-serif;color:var(--navy);background:#f8fcff}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}.nav{position:sticky;top:14px;z-index:20;margin:14px auto;width:min(1160px,92%);display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:#ffffffdf;backdrop-filter:blur(12px);border:1px solid #dcebf4;border-radius:22px;box-shadow:0 8px 25px #142b4510}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.08rem}.logo{width:40px;height:40px;background:var(--teal);border-radius:13px;display:grid;place-items:center;font-size:23px}.links{display:flex;gap:30px;font-weight:800;font-size:.95rem}.links a:hover{color:#14a99c}.navright{display:flex;gap:10px;align-items:center}.teacher{font-size:.85rem;font-weight:800;color:var(--muted);border:1px solid #d9e5ef;padding:10px 13px;border-radius:14px}.btn{border:0;border-radius:15px;padding:13px 19px;font-family:inherit;font-weight:900;cursor:pointer;display:inline-block;transition:.22s transform,.22s box-shadow}.btn:hover,.card:hover{transform:translateY(-4px)}.btn-primary{background:var(--yellow);box-shadow:0 5px 0 #e8b64c;color:var(--navy)}.btn-secondary{background:white;border:1px solid #d6e6f0;color:var(--navy)}.hero{padding:70px 0 85px;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px}.eyebrow{letter-spacing:2px;font-size:.78rem;font-weight:900;color:#139d92;background:#e3fbf7;border-radius:30px;padding:9px 14px;display:inline-block}.hero h1{font-size:clamp(2.9rem,5vw,4.5rem);line-height:1.04;letter-spacing:-1.5px;margin:22px 0}.hero h1 .highlight{color:#12a99b;position:relative}.hero p{font-size:1.15rem;line-height:1.75;color:#526a80;max-width:500px}.tagline{font-weight:900;color:var(--navy)!important;font-size:1rem!important;margin-top:20px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.art{min-height:420px;position:relative;background:linear-gradient(135deg,#dff8f5,#eaf6ff 55%,#eee7ff);border-radius:42px;overflow:hidden;display:grid;place-items:center}.art:before,.art:after{content:'';position:absolute;border-radius:50%;background:#fff8;}.art:before{width:270px;height:270px;right:-60px;top:-60px}.art:after{width:180px;height:180px;left:-60px;bottom:-60px}.orbit{position:absolute;width:330px;height:330px;border:2px dashed #80cfc6;border-radius:50%;animation:spin 28s linear infinite}.orb{position:absolute;font-size:38px;animation:float 3.5s ease-in-out infinite}.orb1{top:45px;left:60px}.orb2{right:55px;top:100px;animation-delay:1s}.orb3{left:45px;bottom:65px;animation-delay:1.4s}.orb4{right:45px;bottom:45px;animation-delay:.7s}.explorer{position:relative;z-index:2;width:210px;height:270px;display:flex;flex-direction:column;align-items:center;justify-content:center}.helmet{width:145px;height:155px;background:#fff;border:10px solid #9bd9f3;border-radius:50% 50% 45% 45%;box-shadow:inset 0 -8px #d9f2ff,0 12px 20px #142b4520;position:relative}.face{position:absolute;left:27px;top:36px;width:73px;height:65px;background:#ffdbb7;border-radius:48%;}.eye{position:absolute;top:25px;width:8px;height:12px;background:var(--navy);border-radius:50%}.eye.l{left:20px}.eye.r{right:20px}.smile{position:absolute;width:26px;height:12px;border-bottom:3px solid #bd694e;border-radius:50%;left:23px;top:39px}.helmet:after{content:'✦';position:absolute;color:var(--yellow);font-size:28px;right:-15px;top:0}.body{width:130px;height:100px;margin-top:-7px;background:#fff;border-radius:30px 30px 24px 24px;border:6px solid #8ecfe9;position:relative}.body:before{content:'';position:absolute;width:42px;height:48px;background:var(--teal);border:4px solid #fff;border-radius:13px;left:38px;top:17px}.arm{position:absolute;width:35px;height:65px;background:#d8f2ff;border:5px solid #8ecfe9;border-radius:22px;top:10px}.arm.a{left:-25px;transform:rotate(25deg)}.arm.b{right:-25px;transform:rotate(-25deg)}.tile{position:absolute;z-index:3;bottom:28px;right:25px;background:#fff;border-radius:18px;padding:14px;box-shadow:0 12px 24px #142b4520;transform:rotate(5deg);font-weight:900}.tile span{display:block;font-size:.72rem;color:#6c8297;margin-top:3px}.section{padding:80px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 45px}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 14px;letter-spacing:-1px}.section-head p{font-size:1.08rem;line-height:1.7;color:var(--muted)}.intro{background:white}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.intro-copy h2{font-size:2.7rem;line-height:1.15}.intro-copy p{color:var(--muted);font-size:1.08rem;line-height:1.8}.intro-visual{background:var(--lav);border-radius:35px;min-height:290px;display:grid;place-items:center;position:relative;overflow:hidden}.big-beaker{font-size:110px;filter:drop-shadow(0 10px 10px #142b4520);animation:float 4s infinite}.bubble{position:absolute;border-radius:50%;background:#fff9;width:50px;height:50px}.b1{top:40px;left:45px}.b2{right:55px;bottom:50px;width:80px;height:80px}.topics{background:var(--sky)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:white;border-radius:26px;padding:22px;border:1px solid #dbeaf4;transition:.25s;box-shadow:0 10px 24px #142b4507;min-height:270px}.card-art{height:115px;border-radius:20px;display:grid;place-items:center;font-size:62px;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:1.18rem}.card p{margin:0;color:var(--muted);line-height:1.55;font-size:.93rem}.card:nth-child(1) .card-art{background:#e0faf6}.card:nth-child(2) .card-art{background:#fff1d1}.card:nth-child(3) .card-art{background:#ffe6e2}.card:nth-child(4) .card-art{background:#e9e1ff}.journey{background:#fff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;position:relative}.steps:before{content:'';position:absolute;top:60px;left:18%;right:18%;border-top:3px dashed #a5dcd6;z-index:0}.step{text-align:center;position:relative;z-index:1;padding:10px 20px}.step-icon{width:125px;height:125px;border-radius:36px;display:grid;place-items:center;font-size:60px;margin:0 auto 25px;box-shadow:0 12px 20px #142b4510}.step:nth-child(1) .step-icon{background:#dff8f5}.step:nth-child(2) .step-icon{background:#fff0ce}.step:nth-child(3) .step-icon{background:#e9e1ff}.step h3{font-size:1.4rem;margin:0 0 10px}.step p{color:var(--muted);line-height:1.7}.cta{background:linear-gradient(125deg,#142b45,#21647b);color:white;border-radius:38px;padding:70px 35px;text-align:center;position:relative;overflow:hidden}.cta h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 15px}.cta p{color:#d4e8f3;font-size:1.1rem}.cta .btn{margin-top:20px}.cta .spark{position:absolute;font-size:35px;opacity:.8}.s1{left:9%;top:20%}.s2{right:10%;bottom:20%}.footer{padding:35px 0;margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer .links{gap:20px;font-size:.9rem}.footer small{color:var(--muted)}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:30px;padding-top:50px}.art{min-height:390px}.cards{grid-template-columns:repeat(2,1fr)}.intro-grid{grid-template-columns:1fr}.steps:before{display:none}}
+@media(max-width:600px){.links{display:none}.nav{padding:10px 13px}.teacher{display:none}.hero h1{font-size:3rem}.art{min-height:340px}.orbit{width:260px;height:260px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.footer{flex-direction:column;text-align:center}.footer .links{display:flex}.section{padding:55px 0}.cta{padding:55px 22px}}
+
+/* Student welcome modal */
+.modal-overlay{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,43,69,.58);backdrop-filter:blur(7px)}
+.modal-overlay.open{display:flex}.modal{position:relative;width:min(480px,100%);background:#fff;border-radius:30px;padding:34px 30px 30px;text-align:center;box-shadow:0 24px 70px #142b4540;animation:modalpop .25s ease-out;overflow:hidden}
+.modal:before{content:'';position:absolute;width:170px;height:170px;background:var(--sky);border-radius:50%;top:-90px;right:-60px}.modal-deco{position:relative;font-size:52px;margin-bottom:8px;animation:float 3s ease-in-out infinite}.modal h2{position:relative;font-size:2rem;margin:10px 0;color:var(--navy)}.modal p{position:relative;color:var(--muted);line-height:1.6;margin:0 0 22px}.modal label{display:block;text-align:left;font-weight:900;margin-bottom:8px}.modal input{width:100%;padding:15px 16px;border:2px solid #dcebf4;border-radius:16px;font:inherit;outline:none;color:var(--navy);margin-bottom:18px}.modal input:focus{border-color:var(--teal);box-shadow:0 0 0 4px #42d9c522}.modal .btn{width:100%;font-size:1rem}.modal-close{position:absolute;right:15px;top:15px;width:38px;height:38px;border:0;border-radius:12px;background:#eef6fb;font-size:22px;cursor:pointer;z-index:2;color:var(--navy)}.welcome-confirm{display:none;margin-top:16px;padding:16px;background:#e3fbf7;border-radius:18px;font-weight:900;font-size:1.1rem;color:#087f75}.welcome-confirm.show{display:block}.modal form.hide{display:none}.name-error{display:none;color:#b42318;text-align:left;font-weight:800;font-size:.9rem;margin:-8px 0 14px}.name-error.show{display:block}[hidden]{display:none!important}@keyframes modalpop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+
+/* Adventure briefing and level placeholder */
+#adventurePage{display:none;min-height:100vh;padding:24px 0 70px;background:radial-gradient(circle at 15% 8%,#e3fbf7 0,transparent 27%),radial-gradient(circle at 90% 15%,#e9e1ff 0,transparent 25%),#f8fcff}#adventurePage.active{display:block}.adventure-wrap{width:min(1160px,92%);margin:auto}.welcome-banner{text-align:center;padding:40px 20px 28px}.welcome-banner .eyebrow{margin-bottom:15px}.welcome-banner h1{font-size:clamp(2.3rem,5vw,4rem);margin:12px 0;color:var(--navy);line-height:1.1}.welcome-banner h1 span{color:#13a99b}.welcome-banner h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:12px 0}.welcome-banner p{color:var(--muted);font-size:1.08rem}.mission-panel{border-radius:34px;padding:30px;background:linear-gradient(125deg,#142b45,#245b78);color:white;display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center;box-shadow:0 20px 45px #142b4520;overflow:hidden;position:relative}.mission-panel h2{font-size:clamp(1.6rem,3vw,2.5rem);margin:10px 0}.mission-panel p{color:#d9ecf6;line-height:1.75}.mission-illustration{min-height:220px;border-radius:25px;background:linear-gradient(140deg,#dff8f5,#e9e1ff);display:grid;place-items:center;font-size:clamp(4rem,9vw,7rem);position:relative}.mission-illustration span{position:absolute;animation:float 3.5s ease-in-out infinite}.mission-illustration span:nth-child(1){top:18px;left:25px;font-size:2.4rem}.mission-illustration span:nth-child(2){right:22px;top:35px;font-size:2.6rem}.mission-illustration span:nth-child(3){left:28px;bottom:20px;font-size:2.3rem}.quest-heading{text-align:center;padding:48px 10px 15px}.quest-heading h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:8px}.quest-heading p{color:var(--muted)}.quest-map{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:35px;padding:28px 0 35px;align-items:stretch}.quest-path{position:absolute;z-index:0;left:25%;right:25%;top:50%;height:0;border-top:8px dotted #42d9c5;transform:rotate(-8deg);filter:drop-shadow(0 0 8px #42d9c577)}.level-zone{position:relative;z-index:1;padding:25px;border-radius:36px;border:3px solid #fff;box-shadow:0 15px 35px #142b4515;overflow:hidden}.level-zone.level-one{background:linear-gradient(160deg,#dff8f5,#fff);transform:rotate(-1deg)}.level-zone.level-two{background:linear-gradient(160deg,#e9e1ff,#fff);transform:rotate(1deg)}.level-badge{display:inline-flex;background:var(--navy);color:#fff;border-radius:30px;padding:9px 14px;font-weight:900;font-size:.83rem;letter-spacing:.5px}.level-zone.level-one .level-badge{background:#079b8d}.level-zone.level-two .level-badge{background:#7254b5}.zone-art{height:145px;display:grid;place-items:center;font-size:5.5rem;position:relative}.zone-art .mini{position:absolute;font-size:2.2rem;animation:float 3s infinite}.zone-art .mini:nth-child(2){top:10px;left:18%}.zone-art .mini:nth-child(3){bottom:5px;right:18%}.level-zone h3{font-size:1.65rem;margin:5px 0}.level-zone h4{margin:0 0 12px;color:#087f75}.level-zone.level-two h4{color:#7254b5}.level-zone p{color:var(--muted);line-height:1.65}.mission-list{padding:0 0 0 20px;color:var(--navy);line-height:1.8;font-weight:700}.mission-list li::marker{color:#13a99b}.level-two .mission-list li::marker{color:#8a70ce}.start-marker{display:inline-block;background:#ffd166;padding:7px 12px;border-radius:12px;font-size:.8rem;font-weight:900;margin-top:3px}.how-panel{background:#fff;border:1px solid #dcebf4;border-radius:30px;padding:30px;box-shadow:0 12px 30px #142b4508;margin-top:28px}.how-panel h2{text-align:center;font-size:2rem;margin-top:0}.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.how-item{display:flex;align-items:center;gap:13px;background:#f5fbff;padding:16px;border-radius:18px;font-weight:800;line-height:1.4}.how-item:nth-child(odd){background:#e3fbf7}.how-item .ico{font-size:1.8rem}.adventure-bottom{text-align:center;padding:38px 10px}.adventure-bottom .btn{font-size:1.08rem;padding:17px 25px}.placeholder-page{display:none;min-height:100vh;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 20% 20%,#e3fbf7,transparent 30%),radial-gradient(circle at 85% 85%,#e9e1ff,transparent 30%),#f8fcff;padding:25px}.placeholder-page.active{display:flex}.placeholder-box{background:white;padding:45px 30px;border-radius:34px;box-shadow:0 20px 50px #142b4520;max-width:650px;width:100%}.placeholder-box h1{font-size:clamp(2.3rem,5vw,4rem);letter-spacing:1px}.placeholder-box p{font-size:1.2rem;color:var(--muted)}
+@media(max-width:760px){.mission-panel{grid-template-columns:1fr}.quest-map{grid-template-columns:1fr;gap:25px}.quest-path{left:50%;right:auto;top:45%;height:100px;border-top:0;border-left:8px dotted #42d9c5;transform:none}.level-zone.level-one,.level-zone.level-two{transform:none}.how-grid{grid-template-columns:1fr 1fr}.mission-illustration{min-height:180px}}
+@media(max-width:500px){.how-grid{grid-template-columns:1fr}.mission-panel{padding:22px}.level-zone{padding:20px}.welcome-banner{padding-top:30px}}
+
+</style></head>
+<body>
+<header class="nav"><a class="brand" href="#home"><span class="logo">🧪</span>Science PlayLab</a><nav class="links"><a href="#home">Beranda</a><a href="#explore">Jelajahi</a><a href="#about">Tentang</a></nav><div class="navright"><span class="teacher">♧ Teacher Mode</span><button class="btn btn-primary open-name-modal" type="button">Let's Play! ↗</button></div></header>
+<main><section class="hero wrap" id="home"><div><span class="eyebrow">✦ PETUALANGAN SAINS DIMULAI DI SINI</span><h1>Rasa Ingin Tahu Membawamu <span class="highlight">Lebih Jauh!</span></h1><p>Jelajahi sains, temukan hal baru, dan tantang cara berpikirmu melalui petualangan belajar yang menyenangkan.</p><p class="tagline">Bermain untuk Memahami. Tantang Diri untuk Berpikir.</p><div class="actions"><a class="btn btn-primary" href="#explore">Mari Jelajahi! ✨</a><a class="btn btn-secondary" href="#about">Kenali Science PlayLab</a></div></div><div class="art"><div class="orbit"></div><div class="orb orb1">✦</div><div class="orb orb2">🫧</div><div class="orb orb3">⚛️</div><div class="orb orb4">⭐</div><div class="explorer"><div class="helmet"><div class="face"><i class="eye l"></i><i class="eye r"></i><i class="smile"></i></div></div><div class="body"><div class="arm a"></div><div class="arm b"></div></div></div><div class="tile">🧩 Misi terbuka!<span>Siap menghadapi tantangan baru?</span></div></div></section>
+<section class="section intro" id="about"><div class="wrap intro-grid"><div class="intro-copy"><span class="eyebrow">WADAH BERMAIN UNTUK PIKIRANMU</span><h2>Lebih dari Sekadar <span style="color:#12a99b">Belajar.</span></h2><p>Sains penuh dengan pertanyaan, penemuan, dan kejutan. Science PlayLab mengajakmu menjelajahi konsep, menantang pemikiran, dan menemukan sains melalui permainan.</p></div><div class="intro-visual"><div class="bubble b1"></div><div class="bubble b2"></div><div class="big-beaker">🧪</div><div style="position:absolute;top:30px;right:25px;font-size:35px">✨</div><div style="position:absolute;bottom:25px;left:30px;font-size:35px">⚛️</div></div></div></section>
+<section class="section topics" id="explore"><div class="wrap"><div class="section-head"><span class="eyebrow">PILIH WAHANA BELAJARMU</span><h2>Jelajahi Wahana Sainsmu!</h2><p>Masuki dunia sains dan temukan hal-hal yang dapat kamu pelajari.</p></div><div class="cards"><article class="card"><div class="card-art">🧊🫧</div><h3>Zat dan Perubahannya</h3><p>Jelajahi dunia zat dan temukan bagaimana berbagai materi mengalami perubahan.</p></article><article class="card"><div class="card-art">📏🔍</div><h3>Pengukuran</h3><p>Pelajari bagaimana pengukuran digunakan untuk memahami dunia.</p></article><article class="card"><div class="card-art">🌡️🔥</div><h3>Suhu dan Kalor</h3><p>Jelajahi suhu, kalor, dan sains di balik perubahan sehari-hari.</p></article><article class="card"><div class="card-art">🚀⚽</div><h3>Gaya dan Gerak</h3><p>Temukan bagaimana benda bergerak dan apa yang menyebabkan perubahan gerak.</p></article></div></div></section>
+<section class="section journey"><div class="wrap"><div class="section-head"><span class="eyebrow">BELAJAR SAMBIL BERMAIN</span><h2>Perjalananmu, Penemuanmu!</h2><p>Setiap petualangan dimulai dengan rasa ingin tahu. Ikuti perjalanan ini dan temukan ke mana pemikiranmu membawamu.</p></div><div class="steps"><article class="step"><div class="step-icon">🔎</div><h3>01 · Jelajahi</h3><p>Amati fenomena dan temukan konsep sains.</p></article><article class="step"><div class="step-icon">🧩</div><h3>02 · Tantang Dirimu</h3><p>Hadapi tantangan bertahap dan uji pemahamanmu.</p></article><article class="step"><div class="step-icon">💡</div><h3>03 · Temukan</h3><p>Belajar dari umpan balik, coba lagi, dan bangun pemahaman baru.</p></article></div></div></section>
+<section class="wrap"><div class="cta"><span class="spark s1">✦</span><span class="spark s2">⚛</span><h2>Siap Menjelajahi Dunia Sains?</h2><p>Rasa ingin tahu adalah awal dari setiap penemuan.</p><button class="btn btn-primary open-name-modal" type="button">Ayo Bermain! 🚀</button></div></section></main>
+<footer class="wrap footer"><a class="brand" href="#home"><span class="logo">🧪</span>Science PlayLab</a><div class="links"><a href="#home">Beranda</a><a href="#explore">Jelajahi</a><a href="#about">Tentang</a></div><small>Bermain untuk Memahami. Tantang Diri untuk Berpikir. · Dibuat untuk pikiran yang penuh rasa ingin tahu.</small></footer>
+
+<div class="modal-overlay" id="nameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><button class="modal-close" type="button" aria-label="Close modal" id="closeNameModal">×</button><div class="modal-deco">🧪✨</div><h2 id="modalTitle">Selamat datang, Jelajahir!</h2><p>Sebelum petualanganmu dimulai, masukkan namamu.</p><form id="nameForm" novalidate><label for="studentName">Namamu</label><input id="studentName" name="studentName" type="text" placeholder="Masukkan namamu di sini..." autocomplete="given-name" required><button class="btn btn-primary" id="startAdventureButton" type="submit">Mulai Petualanganku! 🚀</button><div class="name-error" id="nameError" role="alert" aria-live="polite"></div></form><div class="welcome-confirm" id="welcomeConfirm" role="status"></div></div></div>
+
+<section id="adventurePage"><div class="adventure-wrap">
+<div class="welcome-banner"><span class="eyebrow">✦ PROFIL PENJELAJAH TERKONFIRMASI</span><h1>WELCOME, <span id="adventureStudentName">EXPLORER</span>!</h1><h2>Petualangan Sainsmu Dimulai!</h2><p>Siap mengungkap misteri zat dan perubahannya? Petualanganmu dimulai di sini!</p></div>
+<div class="mission-panel"><div><span class="eyebrow">✦ MISI MENANTIMU</span><h2>MISIMU: MISTERI ZAT</h2><p>Jelajahi the world of matter, discover how materials change, and solve science mysteries through exciting challenges!</p></div><div class="mission-illustration"><span>⚛️</span><span>✨</span><span>🧪</span>🧑‍🚀🔬</div></div>
+<div class="quest-heading"><span class="eyebrow">PILIH JALAN PETUALANGAN</span><h2>Dua Level. Satu Misteri.</h2><p>Ikuti peta misi, mulai dari penemuan hingga memecahkan misteri.</p></div>
+<div class="quest-map"><div class="quest-path"></div>
+<article class="level-zone level-one"><span class="level-badge">LEVEL 01 — MISI PENEMUAN</span><div class="zone-art">🔎🧪<span class="mini">🫧</span><span class="mini">✨</span></div><span class="start-marker">🚩 TITIK MULAI</span><h3>MISI PENEMUAN</h3><h4>Amati. Kenali. Klasifikasikan.</h4><p>Kenali ciri perubahan zat, temukan petunjuk, dan klasifikasikan perubahan fisika serta kimia melalui tantangan interaktif.</p><strong>Misi pembelajaran:</strong><ul class="mission-list"><li>Mengenali perubahan zat.</li><li>Mengidentifikasi ciri perubahan fisika dan kimia.</li><li>Mengklasifikasikan fenomena berdasarkan cirinya.</li></ul></article>
+<article class="level-zone level-two"><span class="level-badge">LEVEL 02 — PEMECAH MISTERI</span><div class="zone-art">🕵️‍♂️🗂️<span class="mini">💡</span><span class="mini">⚗️</span></div><h3>PEMECAH MISTERI</h3><h4>Analisis. Jelaskan. Terapkan. Pecahkan.</h4><p>Gunakan pemahaman sainsmu untuk menganalisis bukti, menjelaskan perubahan zat, menyelesaikan masalah sehari-hari, dan mengungkap misteri akhir.</p><strong>Misi pembelajaran:</strong><ul class="mission-list"><li>Menganalisis bukti perubahan zat.</li><li>Menjelaskan fenomena berdasarkan penalaran sains.</li><li>Menerapkan konsep dalam situasi sehari-hari.</li><li>Memecahkan misteri sains berdasarkan bukti.</li></ul></article></div>
+<div class="how-panel"><h2>🎮 CARA BERMAIN</h2><div class="how-grid"><div class="how-item"><span class="ico">🧍</span><span>Jalani petualangan ini secara mandiri.</span></div><div class="how-item"><span class="ico">📖</span><span>Baca setiap tantangan dengan cermat.</span></div><div class="how-item"><span class="ico">🧠</span><span>Pikirkan jawabanmu sebelum memilih.</span></div><div class="how-item"><span class="ico">💡</span><span>Jelajahi feedback and hints when available.</span></div><div class="how-item"><span class="ico">🔄</span><span>Belajar dari kesalahan dan coba lagi.</span></div><div class="how-item"><span class="ico">🔐</span><span>Selesaikan tantangan untuk mengungkap misteri zat.</span></div></div></div>
+<div class="adventure-bottom"><button class="btn btn-primary" id="startLevel01" type="button">START LEVEL 01 — MISI PENEMUAN! 🚀</button></div></div></section>
+<section class="placeholder-page" id="level01Placeholder"><div class="placeholder-box"><div style="font-size:4rem">🔬✨</div><h1>MISI PENEMUAN</h1><p>Tantangan sains pertamamu segera dimulai!</p></div></section>
+
+<script>
+(()=>{
+ const modal=document.getElementById('nameModal');
+ const form=document.getElementById('nameForm');
+ const input=document.getElementById('studentName');
+ const startButton=document.getElementById('startAdventureButton');
+ const confirmBox=document.getElementById('welcomeConfirm');
+ const errorBox=document.getElementById('nameError');
+ const home=document.querySelector('main');
+ const header=document.querySelector('header.nav');
+ const footer=document.querySelector('footer');
+ const adventure=document.getElementById('adventurePage');
+ const placeholder=document.getElementById('level01Placeholder');
+ const NAME_KEY='sciencePlayLabStudentName';
+ const PAGE_KEY='sciencePlayLabCurrentPage';
+ const memoryStore={};
+ function save(key,value){
+  memoryStore[key]=value;
+  try{window.sessionStorage.setItem(key,value)}catch(error){}
+ }
+ function read(key){
+  try{const value=window.sessionStorage.getItem(key);if(value!==null)return value}catch(error){}
+  return memoryStore[key]||'';
+ }
+ function showPage(page){
+  const isAdventure=page==='adventure';
+  const isLevel01=page==='level01';
+  const hideBeranda=isAdventure||isLevel01;
+  home.hidden=hideBeranda;
+  header.hidden=hideBeranda;
+  footer.hidden=hideBeranda;
+  adventure.classList.toggle('active',isAdventure);
+  placeholder.classList.toggle('active',isLevel01);
+  window.scrollTo(0,0);
+ }
+ function renderAdventure(name){
+  document.getElementById('adventureStudentName').textContent=name.toUpperCase();
+  showPage('adventure');
+ }
+ function openModal(){
+  modal.classList.add('open');
+  form.classList.remove('hide');
+  confirmBox.classList.remove('show');
+  confirmBox.textContent='';
+  errorBox.classList.remove('show');
+  errorBox.textContent='';
+  input.value='';
+  setTimeout(()=>input.focus(),80);
+ }
+ function closeModal(){modal.classList.remove('open')}
+ function startAdventure(event){
+  if(event)event.preventDefault();
+  const name=String(input.value||'').trim().replace(/\s+/g,' ');
+  if(!name){
+   errorBox.textContent='Silakan masukkan namamu sebelum memulai petualangan.';
+   errorBox.classList.add('show');
+   input.focus();
+   return false;
+  }
+  input.value=name;
+  save(NAME_KEY,name);
+  save(PAGE_KEY,'adventure');
+  confirmBox.textContent='Selamat datang, '+name+'! Petualangan sainsmu menanti! ✨';
+  confirmBox.classList.add('show');
+  renderAdventure(name);
+  closeModal();
+  return false;
+ }
+ document.querySelectorAll('.open-name-modal').forEach(button=>button.addEventListener('click',openModal));
+ document.querySelectorAll('header.nav .brand, header.nav a[href="#home"]').forEach(link=>link.addEventListener('click',event=>{
+  if(read(PAGE_KEY)==='adventure'||read(PAGE_KEY)==='level01'){
+   event.preventDefault();
+   save(PAGE_KEY,'home');
+   showPage('home');
+  }
+ }));
+ document.getElementById('closeNameModal').addEventListener('click',closeModal);
+ modal.addEventListener('click',event=>{if(event.target===modal)closeModal()});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&modal.classList.contains('open'))closeModal()});
+ input.addEventListener('input',()=>{
+  if(input.value.trim()){
+   errorBox.classList.remove('show');
+   errorBox.textContent='';
+  }
+ });
+ // Explicit click handling prevents the primary button from depending on implicit form behavior.
+ startButton.addEventListener('click',startAdventure);
+ // Pressing Enter in the name field follows the same navigation path.
+ form.addEventListener('submit',startAdventure);
+ document.getElementById('startLevel01').addEventListener('click',()=>{
+  save(PAGE_KEY,'level01');
+  showPage('level01');
+ });
+ const savedName=(read(NAME_KEY)||'').trim();
+ const savedPage=read(PAGE_KEY);
+ if(savedName&&savedPage==='adventure')renderAdventure(savedName);
+ else if(savedName&&savedPage==='level01')showPage('level01');
+})();
+</script></body></html>
